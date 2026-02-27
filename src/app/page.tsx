@@ -2,7 +2,7 @@ import Image from "next/image"
 import { PlaceHolderImages } from "@/lib/placeholder-images"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Target, Flag, Rocket, ChevronRight } from "lucide-react"
+import { Target, Flag, Rocket, ChevronRight, Cpu, Users, BarChart3 } from "lucide-react"
 
 export default function AboutPage() {
   const profileImage = PlaceHolderImages.find(img => img.id === 'profile-pic')
@@ -22,21 +22,22 @@ export default function AboutPage() {
           </div>
           <div className="space-y-6 text-center md:text-left">
             <div>
-              <h1 className="text-4xl md:text-6xl mb-2 font-headline tracking-tight">Technical Project Manager</h1>
+              <h1 className="text-4xl md:text-6xl mb-2 font-headline tracking-tight">Technical Lead & Head of Delivery</h1>
               <p className="text-xl text-primary font-medium flex items-center justify-center md:justify-start gap-2">
-                Advancing Technical Leadership & Head of Delivery
+                Advancing Technical Leadership & Strategic Program Delivery
               </p>
             </div>
             <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
-              I am a results-oriented Technical Project Manager with a deep foundation in Software Engineering. 
+              I am a results-oriented Technical Lead with a deep foundation in Software Engineering. 
               My expertise lies at the intersection of complex technical architecture and strategic program delivery. 
               I am passionate about building cross-functional teams and standardizing delivery frameworks to 
-              ensure high-quality, scalable results.
+              ensure high-quality, scalable results for enterprise-grade SaaS products.
             </p>
             <div className="flex flex-wrap justify-center md:justify-start gap-3">
-              <Badge variant="secondary" className="px-3 py-1 text-sm">Agile Methodology</Badge>
+              <Badge variant="secondary" className="px-3 py-1 text-sm">Agile Mastery</Badge>
+              <Badge variant="secondary" className="px-3 py-1 text-sm">System Design</Badge>
               <Badge variant="secondary" className="px-3 py-1 text-sm">Stakeholder Management</Badge>
-              <Badge variant="secondary" className="px-3 py-1 text-sm">Risk Mitigation</Badge>
+              <Badge variant="secondary" className="px-3 py-1 text-sm">AI Integration</Badge>
             </div>
           </div>
         </div>
@@ -51,12 +52,12 @@ export default function AboutPage() {
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4 pt-4">
-            <p className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">Next 30–60 Days</p>
+            <p className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">Strategic Objectives</p>
             <ul className="space-y-4">
               {[
                 "Refine a lightweight delivery framework for new client project intake.",
                 "Establish comprehensive requirements and technical spec templates.",
-                "Develop a standardized risk & dependency checklist.",
+                "Develop a standardized risk and dependency checklist.",
                 "Implement a clear communication cadence plan across all streams."
               ].map((goal, i) => (
                 <li key={i} className="flex gap-3 group">
@@ -87,7 +88,7 @@ export default function AboutPage() {
                 "Transition into a Director of Technical Program Management role.",
                 "Oversee multiple high-visibility cross-functional programs.",
                 "Build and lead a world-class Delivery department.",
-                "Champion organizational efficiency through strategic TPM leadership."
+                "Champion organizational efficiency through strategic leadership."
               ].map((goal, i) => (
                 <li key={i} className="flex gap-3 group">
                   <div className="mt-1 flex size-5 shrink-0 items-center justify-center rounded-full bg-white/20">
@@ -102,19 +103,28 @@ export default function AboutPage() {
       </div>
 
       <section className="mt-16 text-center">
-        <h2 className="text-3xl font-headline mb-8">What Motivates Me</h2>
+        <h2 className="text-3xl font-headline mb-8">Professional Philosophy</h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
           <div className="p-6 rounded-2xl bg-white shadow-md hover:shadow-lg transition-all">
+            <div className="flex justify-center mb-4 text-primary">
+              <Cpu className="size-8" />
+            </div>
             <h3 className="text-xl font-bold mb-2">Technical Excellence</h3>
-            <p className="text-muted-foreground text-sm">Ensuring the underlying architecture is robust enough to support business objectives.</p>
+            <p className="text-muted-foreground text-sm">I ensure that underlying architectures are robust, scalable, and fully aligned with strategic business objectives.</p>
           </div>
           <div className="p-6 rounded-2xl bg-white shadow-md hover:shadow-lg transition-all">
+            <div className="flex justify-center mb-4 text-secondary">
+              <Users className="size-8" />
+            </div>
             <h3 className="text-xl font-bold mb-2">Team Empowerment</h3>
-            <p className="text-muted-foreground text-sm">Removing blockers and fostering an environment where engineers can do their best work.</p>
+            <p className="text-muted-foreground text-sm">I focus on removing blockers and fostering a collaborative environment where engineers can deliver their best work.</p>
           </div>
           <div className="p-6 rounded-2xl bg-white shadow-md hover:shadow-lg transition-all">
+            <div className="flex justify-center mb-4 text-accent">
+              <BarChart3 className="size-8" />
+            </div>
             <h3 className="text-xl font-bold mb-2">Measured Impact</h3>
-            <p className="text-muted-foreground text-sm">Driving growth through data-backed decisions and standardized delivery metrics.</p>
+            <p className="text-muted-foreground text-sm">I drive growth through data-backed decisions, standardized delivery metrics, and value-driven prioritization.</p>
           </div>
         </div>
       </section>

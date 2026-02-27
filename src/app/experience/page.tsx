@@ -8,14 +8,14 @@ const workHistory = [
     company: "Property Analytics",
     location: "Remote",
     dates: "2023 - Present",
-    description: "Leading the architectural vision and strategic delivery of enterprise-grade SaaS products and advanced AI-driven analytical platforms.",
+    description: "I lead the architectural vision and strategic delivery of enterprise-grade SaaS products and advanced AI-driven analytical platforms.",
     responsibilities: [
-      "Spearheaded the successful launch of core SaaS products, ensuring high availability and seamless user onboarding.",
-      "Architected and built AI-powered solutions that leverage complex datasets to provide actionable property insights.",
-      "Collaborated with executive stakeholders to shape product roadmaps, aligning technical capabilities with business growth objectives.",
-      "Directed technical feasibility validations for high-impact features to ensure architectural integrity and delivery certainty.",
-      "Implemented value-driven prioritization frameworks to optimize engineering resources and accelerate time-to-market.",
-      "Championed data-driven delivery decisions by utilizing performance metrics to mitigate risks and streamline development cycles."
+      "I spearheaded the successful launch of core SaaS products, ensuring high availability and seamless user onboarding.",
+      "I architected and built AI-powered solutions that leverage complex datasets to provide actionable property insights.",
+      "I collaborate with executive stakeholders to shape product roadmaps, aligning technical capabilities with business growth objectives.",
+      "I direct technical feasibility validations for high-impact features to ensure architectural integrity and delivery certainty.",
+      "I implemented value-driven prioritization frameworks to optimize engineering resources and accelerate time-to-market.",
+      "I champion data-driven delivery decisions by utilizing performance metrics to mitigate risks and streamline development cycles."
     ],
     achievement: "Successfully orchestrated the delivery of multi-team, multi-year initiatives at scale, significantly expanding platform capabilities for institutional clients."
   },
@@ -24,11 +24,12 @@ const workHistory = [
     company: "Innovate AI",
     location: "New York, NY",
     dates: "2018 - 2023",
-    description: "Oversaw the technical roadmap and cross-functional delivery of AI-driven analytics tools for high-growth startups.",
+    description: "I oversaw the technical roadmap and cross-functional delivery of AI-driven analytics tools for high-growth startups.",
     responsibilities: [
-      "Mentored a team of software engineers in modern full-stack development and agile delivery practices.",
-      "Introduced automated CI/CD pipelines, improving deployment frequency and system reliability by 50%.",
-      "Translated complex business requirements into detailed technical specifications for engineering execution."
+      "I mentored a team of software engineers in modern full-stack development and agile delivery practices.",
+      "I introduced automated CI/CD pipelines, improving deployment frequency and system reliability by 50%.",
+      "I translated complex business requirements into detailed technical specifications for engineering execution.",
+      "I managed project budgets and timelines to ensure consistent delivery across multiple concurrent workstreams."
     ],
     achievement: "Scaled the core analytics platform to handle a 10x increase in data throughput without compromising system latency."
   }
@@ -39,7 +40,7 @@ export default function ExperiencePage() {
     <div className="max-w-4xl mx-auto py-12 px-6 lg:px-12">
       <div className="mb-12">
         <h1 className="text-4xl font-headline mb-4 tracking-tight">Work Experience</h1>
-        <p className="text-lg text-muted-foreground">A track record of technical leadership and successful large-scale program delivery.</p>
+        <p className="text-lg text-muted-foreground">My record of technical leadership and successful large-scale program delivery.</p>
       </div>
 
       <div className="space-y-12 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-border before:to-transparent">
@@ -62,7 +63,7 @@ export default function ExperiencePage() {
                 </CardHeader>
                 <CardContent className="space-y-6">
                   <p className="text-muted-foreground italic border-l-2 border-accent pl-4">
-                    "{role.description}"
+                    {role.description}
                   </p>
                   
                   <div className="space-y-3">
@@ -72,8 +73,8 @@ export default function ExperiencePage() {
                     </h4>
                     <ul className="space-y-2">
                       {role.responsibilities.map((resp, i) => (
-                        <li key={i} className="text-sm text-muted-foreground leading-relaxed">
-                          • {resp}
+                        <li key={i} className="text-sm text-muted-foreground leading-relaxed flex items-start gap-2">
+                          <span className="text-primary mt-1">•</span> {resp}
                         </li>
                       ))}
                     </ul>
@@ -82,7 +83,7 @@ export default function ExperiencePage() {
                   <div className="pt-4 border-t border-border/50">
                     <h4 className="text-sm font-bold uppercase tracking-wider text-primary flex items-center gap-2 mb-2">
                       <Trophy className="size-4" /> 
-                      Major Achievement
+                      Impact & Achievement
                     </h4>
                     <p className="text-sm font-medium text-foreground bg-primary/5 p-3 rounded-lg border border-primary/10">
                       {role.achievement}
