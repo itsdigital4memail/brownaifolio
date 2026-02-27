@@ -11,23 +11,23 @@ import {
   MapPin, 
   Calendar,
   Globe,
-  ArrowRight
+  ExternalLink
 } from "lucide-react"
 import Link from "next/link"
 
 const contactInfo = [
-  { icon: Mail, label: "Professional Email", value: "hello@brownai.tech", link: "mailto:hello@brownai.tech" },
-  { icon: Linkedin, label: "LinkedIn Profile", value: "linkedin.com/in/tpm-brownai", link: "https://linkedin.com" },
-  { icon: Github, label: "GitHub Portfolio", value: "github.com/brownai-tpm", link: "https://github.com" },
-  { icon: Globe, label: "Personal Site", value: "www.brownai.tech", link: "https://example.com" }
+  { icon: Mail, label: "Professional Email", value: "itsdigital4memail@gmail.com", link: "mailto:itsdigital4memail@gmail.com" },
+  { icon: Github, label: "GitHub / Portfolio", value: "github.com/itsdigital4memail", link: "https://github.com/itsdigital4memail/AITraining" },
+  { icon: Globe, label: "Personal Site", value: "itsdigital4me.com", link: "https://www.itsdigital4me.com" },
+  { icon: ExternalLink, label: "Live Project", value: "Property Analytics", link: "https://www.mobileparkmaintenance.net/login" }
 ]
 
 export default function ContactPage() {
   return (
     <div className="max-w-6xl mx-auto py-12 px-6 lg:px-12">
       <div className="mb-12">
-        <h1 className="text-4xl font-headline mb-4 tracking-tight">Contact & Connections</h1>
-        <p className="text-lg text-muted-foreground">Let's collaborate on standardized delivery and technical leadership programs.</p>
+        <h1 className="text-4xl font-headline mb-4 tracking-tight">Contact & Collaboration</h1>
+        <p className="text-lg text-muted-foreground">Let's connect to discuss technical leadership, delivery frameworks, or potential collaborations.</p>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -52,7 +52,7 @@ export default function ContactPage() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-headline">
                 <Calendar className="size-5" />
-                Office Hours
+                Collaboration Hours
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -69,7 +69,7 @@ export default function ContactPage() {
           <CardHeader className="pb-4">
             <CardTitle className="text-2xl font-headline flex items-center gap-3">
               <MessageSquare className="size-6 text-primary" />
-              Send a Message
+              Direct Inquiry
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -93,7 +93,7 @@ export default function ContactPage() {
                 <Textarea id="message" placeholder="How can I help you today?" className="min-h-[150px] border-muted bg-muted/20" />
               </div>
               <Button className="w-full sm:w-auto px-8 h-12 flex items-center gap-2 font-bold tracking-tight">
-                Send Inquiry <Send className="size-4" />
+                Send Message <Send className="size-4" />
               </Button>
             </form>
           </CardContent>
@@ -103,14 +103,14 @@ export default function ContactPage() {
       <div className="mt-16 text-center">
         <h2 className="text-2xl font-headline mb-8">Professional Network</h2>
         <div className="flex flex-wrap justify-center gap-8">
-          <Link href="#" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-medium">
+          <Link href="https://linkedin.com" target="_blank" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-medium">
             <Linkedin className="size-5" /> LinkedIn
           </Link>
-          <Link href="#" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-medium">
+          <Link href="https://github.com/itsdigital4memail/AITraining" target="_blank" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-medium">
             <Github className="size-5" /> GitHub
           </Link>
-          <Link href="#" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-medium">
-            <MessageSquare className="size-5" /> Polywork
+          <Link href="https://www.itsdigital4me.com" target="_blank" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-medium">
+            <Globe className="size-5" /> Portfolio
           </Link>
         </div>
       </div>
