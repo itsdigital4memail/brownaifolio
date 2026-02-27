@@ -4,43 +4,33 @@ import { Briefcase, Calendar, MapPin, CheckCircle2, Trophy } from "lucide-react"
 
 const workHistory = [
   {
-    title: "Technical Project Manager",
-    company: "Global Tech Solutions",
-    location: "Remote / New York",
-    dates: "2020 - Present",
-    description: "Leading multi-million dollar digital transformation projects for Fortune 500 clients.",
-    responsibilities: [
-      "Orchestrate cross-functional teams of 20+ members across engineering, design, and QA.",
-      "Standardize delivery frameworks resulting in a 30% reduction in project lead times.",
-      "Manage stakeholder expectations at the executive level through transparent reporting and risk assessment."
-    ],
-    achievement: "Successfully delivered a flagship e-commerce platform migration 2 months ahead of schedule with zero downtime."
-  },
-  {
     title: "Technical Lead",
-    company: "Innovate AI",
-    location: "San Francisco, CA",
-    dates: "2015 - 2020",
-    description: "Oversaw the technical roadmap and delivery of AI-driven analytics tools.",
+    company: "Property Analytics",
+    location: "Remote",
+    dates: "2023 - Present",
+    description: "Leading the architectural vision and strategic delivery of enterprise-grade SaaS products and advanced AI-driven analytical platforms.",
     responsibilities: [
-      "Mentored a team of 12 software engineers in modern full-stack development practices.",
-      "Introduced CI/CD pipelines and automated testing, improving deployment frequency by 50%.",
-      "Collaborated with product owners to translate business requirements into technical specs."
+      "Spearheaded the successful launch of core SaaS products, ensuring high availability and seamless user onboarding.",
+      "Architected and built AI-powered solutions that leverage complex datasets to provide actionable property insights.",
+      "Collaborated with executive stakeholders to shape product roadmaps, aligning technical capabilities with business growth objectives.",
+      "Directed technical feasibility validations for high-impact features to ensure architectural integrity and delivery certainty.",
+      "Implemented value-driven prioritization frameworks to optimize engineering resources and accelerate time-to-market.",
+      "Championed data-driven delivery decisions by utilizing performance metrics to mitigate risks and streamline development cycles."
     ],
-    achievement: "Scaled the core platform to handle 10x traffic growth without compromising latency or availability."
+    achievement: "Successfully orchestrated the delivery of multi-team, multi-year initiatives at scale, significantly expanding platform capabilities for institutional clients."
   },
   {
-    title: "Software Engineer",
-    company: "StartUp Nexus",
-    location: "Austin, TX",
-    dates: "2008 - 2015",
-    description: "Developed core features for a cloud-based collaboration suite.",
+    title: "Senior Technical Project Manager",
+    company: "Innovate AI",
+    location: "New York, NY",
+    dates: "2018 - 2023",
+    description: "Oversaw the technical roadmap and cross-functional delivery of AI-driven analytics tools for high-growth startups.",
     responsibilities: [
-      "Architected microservices using Java and Spring Boot.",
-      "Integrated third-party APIs for seamless payment processing.",
-      "Optimized database queries for high-performance real-time data syncing."
+      "Mentored a team of software engineers in modern full-stack development and agile delivery practices.",
+      "Introduced automated CI/CD pipelines, improving deployment frequency and system reliability by 50%.",
+      "Translated complex business requirements into detailed technical specifications for engineering execution."
     ],
-    achievement: "Authored a proprietary caching algorithm that reduced server costs by 40% annually."
+    achievement: "Scaled the core analytics platform to handle a 10x increase in data throughput without compromising system latency."
   }
 ]
 
@@ -49,7 +39,7 @@ export default function ExperiencePage() {
     <div className="max-w-4xl mx-auto py-12 px-6 lg:px-12">
       <div className="mb-12">
         <h1 className="text-4xl font-headline mb-4 tracking-tight">Work Experience</h1>
-        <p className="text-lg text-muted-foreground">A track record of technical leadership and successful program delivery.</p>
+        <p className="text-lg text-muted-foreground">A track record of technical leadership and successful large-scale program delivery.</p>
       </div>
 
       <div className="space-y-12 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-border before:to-transparent">
