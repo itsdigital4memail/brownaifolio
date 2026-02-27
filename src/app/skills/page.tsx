@@ -77,7 +77,7 @@ export default function SkillsPage() {
           <Cpu className="size-48" />
         </div>
         <div className="relative z-10 max-w-2xl">
-          <h2 className="text-2xl font-headline mb-4">The Nexus Methodology</h2>
+          <h2 className="text-2xl font-headline mb-4">The BrownAI Methodology</h2>
           <p className="text-lg opacity-90 mb-6">
             My unique approach combines technical depth with project management rigor. I don't just manage timelines; 
             I understand the code, the infrastructure, and the engineer's perspective.

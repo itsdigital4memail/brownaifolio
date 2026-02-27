@@ -16,10 +16,10 @@ import {
 import Link from "next/link"
 
 const contactInfo = [
-  { icon: Mail, label: "Professional Email", value: "hello@nexusfolio.tech", link: "mailto:hello@nexusfolio.tech" },
-  { icon: Linkedin, label: "LinkedIn Profile", value: "linkedin.com/in/tpm-nexus", link: "https://linkedin.com" },
-  { icon: Github, label: "GitHub Portfolio", value: "github.com/nexus-tpm", link: "https://github.com" },
-  { icon: Globe, label: "Personal Site", value: "www.nexusfolio.tech", link: "https://example.com" }
+  { icon: Mail, label: "Professional Email", value: "hello@brownai.tech", link: "mailto:hello@brownai.tech" },
+  { icon: Linkedin, label: "LinkedIn Profile", value: "linkedin.com/in/tpm-brownai", link: "https://linkedin.com" },
+  { icon: Github, label: "GitHub Portfolio", value: "github.com/brownai-tpm", link: "https://github.com" },
+  { icon: Globe, label: "Personal Site", value: "www.brownai.tech", link: "https://example.com" }
 ]
 
 export default function ContactPage() {

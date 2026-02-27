@@ -5,7 +5,7 @@ import { AppSidebar } from "@/components/layout/app-sidebar";
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'NexusFolio | Technical Project Manager Portfolio',
+  title: 'BrownAIFolio | Technical Project Manager Portfolio',
   description: 'Professional portfolio of a Technical Project Manager focusing on technical leadership and standardized delivery frameworks.',
 };
 
