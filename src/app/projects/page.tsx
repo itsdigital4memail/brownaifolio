@@ -8,7 +8,7 @@ import { ExternalLink, Github, ArrowRight } from "lucide-react"
 const projects = [
   {
     title: "Property Analytics",
-    description: "A comprehensive Property Management SaaS platform designed to streamline operations and financial tracking. Orchestrated the technical delivery from requirements gathering through to release management, ensuring a scalable architecture and secure payment integration via Stripe.",
+    description: "I orchestrated the technical delivery of this comprehensive Property Management SaaS platform, ensuring a scalable architecture and secure payment integration via Stripe while managing the full SDLC from requirements to release.",
     image: PlaceHolderImages.find(img => img.id === 'dashboard-ui')?.imageUrl,
     tags: ["SaaS", "Technical Leadership", "FinTech"],
     tech: ["Bootstrap", "Stripe API", "RDBC", "Web Scripting"],
@@ -17,7 +17,7 @@ const projects = [
   },
   {
     title: "PartyPal",
-    description: "An intelligent event tracking application built with a modern web stack. Leveraged Next.js and AI generalist capabilities to create a robust system for managing complex event logistics and attendee engagement with a focus on seamless system design.",
+    description: "I built this intelligent event tracking application to solve complex logistics challenges. I leveraged Next.js and AI capabilities to create a robust system for managing attendee engagement and seamless data synchronization.",
     image: PlaceHolderImages.find(img => img.id === 'team-collab')?.imageUrl,
     tags: ["Event Tech", "AI Integration", "System Design"],
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -26,8 +26,8 @@ const projects = [
   },
   {
     title: "ResumeKeeper",
-    description: "A specialized tool utilizing generative AI to help users build and maintain professional resumes. Focused on high-quality system design and a product-first mindset to solve personal branding challenges through automated content optimization.",
-    image: PlaceHolderImages.find(img => img.id === 'project-framework')?.imageUrl,
+    description: "I developed this specialized tool utilizing generative AI to help users build and maintain professional resumes. My focus was on high-quality system design and a product-first mindset to automate content optimization and branding.",
+    image: PlaceHolderImages.find(img => img.id === 'resumekeeper-ui')?.imageUrl,
     tags: ["Productivity", "GenAI", "Product Mindset"],
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
     link: "https://github.com/itsdigital4memail/ResumeKeeper",
@@ -41,7 +41,7 @@ export default function ProjectsPage() {
       <div className="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div>
           <h1 className="text-4xl font-headline mb-4 tracking-tight">Projects Gallery</h1>
-          <p className="text-lg text-muted-foreground">Select portfolio items highlighting technical problem-solving, AI integration, and real-world impact.</p>
+          <p className="text-lg text-muted-foreground">My record of technical problem-solving, AI integration, and delivering real-world value.</p>
         </div>
         <div className="flex gap-4">
           <Badge variant="secondary" className="px-4 py-2">Featured Work</Badge>

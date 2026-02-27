@@ -7,10 +7,10 @@
       "imageHint": "professional headshot"
     },
     {
-      "id": "project-framework",
-      "description": "Abstract visualization of a project delivery framework",
-      "imageUrl": "https://images.unsplash.com/photo-1431576901776-e539bd916ba2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2Z0d2FyZSUyMGFyY2hpdGVjdHVyZXxlbnwwfHx8fDE3NzIyMTM4NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "software architecture"
+      "id": "resumekeeper-ui",
+      "description": "Screenshot of the ResumeKeeper AI resume builder application",
+      "imageUrl": "https://i.postimg.cc/cLBPjWJ0/Screenshot-2026-02-24-215843.png",
+      "imageHint": "resume builder"
     },
     {
       "id": "team-collab",
