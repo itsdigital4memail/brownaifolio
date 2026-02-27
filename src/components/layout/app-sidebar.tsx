@@ -40,6 +40,11 @@ const navItems = [
 
 export function AppSidebar() {
   const pathname = usePathname()
+  const [mounted, setMounted] = React.useState(false)
+
+  React.useEffect(() => {
+    setMounted(true)
+  }, [])
 
   return (
     <Sidebar collapsible="icon">
@@ -48,7 +53,9 @@ export function AppSidebar() {
           <div className="flex aspect-square size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
             <Cpu className="size-5" />
           </div>
-          <span className="font-headline font-bold text-xl tracking-tight group-data-[collapsible=icon]:hidden">BrownAIFolio</span>
+          <span className="font-headline font-bold text-xl tracking-tight group-data-[collapsible=icon]:hidden">
+            BrownAIFolio
+          </span>
         </Link>
       </SidebarHeader>
       <SidebarContent>
@@ -60,7 +67,7 @@ export function AppSidebar() {
                 <SidebarMenuItem key={item.title}>
                   <SidebarMenuButton 
                     asChild 
-                    isActive={pathname === item.url}
+                    isActive={mounted && pathname === item.url}
                     tooltip={item.title}
                   >
                     <Link href={item.url}>
@@ -81,7 +88,7 @@ export function AppSidebar() {
               <SidebarMenuItem>
                 <SidebarMenuButton 
                   asChild 
-                  isActive={pathname === "/refine"}
+                  isActive={mounted && pathname === "/refine"}
                   tooltip="AI Content Refinement"
                   variant="outline"
                   className="bg-accent/10 hover:bg-accent/20 border-accent/20"
