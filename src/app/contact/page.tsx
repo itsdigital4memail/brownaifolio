@@ -17,7 +17,7 @@ import Link from "next/link"
 
 const contactInfo = [
   { icon: Mail, label: "Professional Email", value: "itsdigital4memail@gmail.com", link: "mailto:itsdigital4memail@gmail.com" },
-  { icon: Github, label: "GitHub / Portfolio", value: "github.com/itsdigital4memail", link: "https://github.com/itsdigital4memail/AITraining" },
+  { icon: Github, label: "GitHub Profile", value: "github.com/itsdigital4memail", link: "https://github.com/itsdigital4memail" },
   { icon: Globe, label: "Personal Site", value: "itsdigital4me.com", link: "https://www.itsdigital4me.com" },
   { icon: ExternalLink, label: "Live Project", value: "Property Analytics", link: "https://www.mobileparkmaintenance.net/login" }
 ]
@@ -106,7 +106,7 @@ export default function ContactPage() {
           <Link href="https://linkedin.com" target="_blank" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-medium">
             <Linkedin className="size-5" /> LinkedIn
           </Link>
-          <Link href="https://github.com/itsdigital4memail/AITraining" target="_blank" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-medium">
+          <Link href="https://github.com/itsdigital4memail" target="_blank" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-medium">
             <Github className="size-5" /> GitHub
           </Link>
           <Link href="https://www.itsdigital4me.com" target="_blank" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-medium">

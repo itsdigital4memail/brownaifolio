@@ -108,7 +108,7 @@ export function AppSidebar() {
           <Link href="https://linkedin.com" target="_blank" className="text-muted-foreground hover:text-primary transition-colors">
             <Linkedin className="size-5" />
           </Link>
-          <Link href="https://github.com/itsdigital4memail/AITraining" target="_blank" className="text-muted-foreground hover:text-primary transition-colors">
+          <Link href="https://github.com/itsdigital4memail" target="_blank" className="text-muted-foreground hover:text-primary transition-colors">
             <Github className="size-5" />
           </Link>
         </div>
