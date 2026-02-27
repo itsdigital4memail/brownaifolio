@@ -14,17 +14,17 @@ const education = [
 
 const certifications = [
   {
-    name: "Project Management Professional (PMP)",
-    organization: "Project Management Institute (PMI)",
+    name: "Project Management Professional",
+    organization: "Project Management Institute",
     date: "2026",
-    id: "PMP-123456789",
+    id: "PMP-PR-2026",
     color: "bg-primary"
   },
   {
-    name: "Certified Scrum Master (CSM)",
-    organization: "Scrum Alliance",
-    date: "2024",
-    id: "CSM-987654321",
+    name: "Agile Scrum Master",
+    organization: "Safe",
+    date: "2023",
+    id: "ASM-SF-2023",
     color: "bg-secondary"
   }
 ]
@@ -40,7 +40,7 @@ export default function EducationPage() {
       <section className="mb-16">
         <div className="flex items-center gap-3 mb-8">
           <div className="p-2 rounded-lg bg-primary/10 text-primary">
-            <GraduationCap className="size-6" />
+            < GraduationCap className="size-6" />
           </div>
           <h2 className="text-2xl font-headline">Academic Qualifications</h2>
         </div>
