@@ -34,13 +34,13 @@ export default function EducationPage() {
     <div className="max-w-4xl mx-auto py-12 px-6 lg:px-12">
       <div className="mb-12">
         <h1 className="text-4xl font-headline mb-4 tracking-tight">Education & Certifications</h1>
-        <p className="text-lg text-muted-foreground">Academic credentials and professional development milestones.</p>
+        <p className="text-lg text-muted-foreground">Academic credentials and professional development milestones that drive technical excellence.</p>
       </div>
 
       <section className="mb-16">
         <div className="flex items-center gap-3 mb-8">
           <div className="p-2 rounded-lg bg-primary/10 text-primary">
-            < GraduationCap className="size-6" />
+            <GraduationCap className="size-6" />
           </div>
           <h2 className="text-2xl font-headline">Academic Qualifications</h2>
         </div>
@@ -95,7 +95,7 @@ export default function EducationPage() {
                 <h3 className="text-xl font-headline mb-1 group-hover:text-primary transition-colors">{cert.name}</h3>
                 <p className="text-sm font-medium text-muted-foreground mb-4">{cert.organization}</p>
                 <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-widest text-muted-foreground pt-4 border-t border-border/50">
-                  <span>ID: {cert.id}</span>
+                  <span>Credential ID: {cert.id}</span>
                   <ExternalLink className="size-3 opacity-0 group-hover:opacity-100 transition-opacity" />
                 </div>
               </CardContent>
@@ -110,7 +110,7 @@ export default function EducationPage() {
         </div>
         <h3 className="text-xl font-headline mb-2">Continuous Learning</h3>
         <p className="text-muted-foreground max-w-lg mb-6 text-sm">
-          Currently pursuing advanced training in Technical Program Management and Strategic Leadership to better support complex engineering organizations.
+          Actively engaged in advanced professional development to stay at the forefront of technical project management and organizational leadership.
         </p>
         <div className="flex gap-4">
           <Badge variant="outline" className="bg-white">Strategic Execution</Badge>
